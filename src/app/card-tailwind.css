@@ -1,0 +1,31 @@
+/*
+مكافئ tailwind لكل كلاس:
+
+body:
+  min-h-screen flex justify-center items-center bg-neutral-900
+
+.card:
+  w-[400px] h-[550px] flex flex-col justify-around items-center rounded-[10px] m-[10px_20px] bg-neutral-800
+
+img:
+  rounded-full w-[90px] h-[90px] mt-[19px]
+
+.card_info:
+  flex flex-col justify-center items-center
+
+.buttons:
+  flex flex-col gap-2.5 mb-2.5
+
+button:
+  flex flex-col bg-neutral-700 w-[300px] h-10 justify-center text-white cursor-pointer transition-all duration-500 rounded-[10px] border-none font-bold text-sm font-[Inter] hover:bg-lime-300 hover:text-neutral-900
+
+h2:
+  text-white font-bold font-[Inter]
+
+.span:
+  text-lime-300 my-2 mb-5 font-bold text-sm font-[Inter]
+
+p:
+  text-white mt-2 font-normal text-sm font-[Inter]
+
+*/ 
